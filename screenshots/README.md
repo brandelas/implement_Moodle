@@ -22,4 +22,10 @@ Opcionais, se houver `terraform apply` autorizado:
 | 11 | `11-moodle-ec2.png` | Moodle acessível pelo DNS público da EC2 |
 | 12 | `12-health-check-ec2.png` | Workflow **Moodle Health Check** ou `health-check.sh` com exit 0 contra a EC2 |
 
+Aula 14 — Chaos Engineering (ver [`docs/chaos-experiment.md`](../docs/chaos-experiment.md)):
+
+| # | Arquivo | O que deve aparecer |
+|---|---|---|
+| 11 | `11-chaos-experiment.png` | Saída de `scripts/chaos-kill-moodle.sh` (falha às 13:06:06 e `docker kill` terminando com `EOF`), `docker compose ps` após a recuperação manual e `RestartCount=0` |
+
 > Antes de salvar, confira se nenhum print mostra senhas, tokens, chaves ou o conteúdo do `.env` / `terraform.tfvars`.
