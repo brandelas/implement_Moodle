@@ -1,0 +1,18 @@
+# CODEOWNERS — define quem revisa cada parte do repositório.
+# Em caso de mais de uma regra para o mesmo arquivo, vale a ÚLTIMA que casar.
+# Referência: https://docs.github.com/articles/about-code-owners
+
+# Documentação (README, CONTRIBUTING, docs/, specs)
+*.md                  @brandelas
+
+# Infraestrutura como código (Terraform)
+/terraform/           @brandelas
+
+# Pipelines de CI/CD (GitHub Actions)
+/.github/workflows/   @brandelas
+
+# Ambiente local (Dockerfile e docker-compose)
+/docker/              @brandelas
+
+# Testes automatizados (pytest + hypothesis)
+/tests/               @brandelas
